@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chez Gastronomique//The Culinary Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07-12-eat-your-jello-day-2026@chezgastronomique.com
+DTSTAMP:20260712T230000Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:Eat Your Jello Day
+DESCRIPTION:Explore this observance in The Culinary Calendar by Chez Gastro
+ nomique: https://chezgastronomique.com/culinary-calendar/july/#07-12-eat-y
+ our-jello-day
+URL:https://chezgastronomique.com/culinary-calendar/july/#07-12-eat-your-je
+ llo-day
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
