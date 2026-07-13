@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chez Gastronomique//The Culinary Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07-13-national-beef-tallow-day-2026@chezgastronomique.com
+DTSTAMP:20260712T230000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:National Beef Tallow Day
+DESCRIPTION:Explore this observance in The Culinary Calendar by Chez Gastro
+ nomique: https://chezgastronomique.com/culinary-calendar/july/#07-13-natio
+ nal-beef-tallow-day
+URL:https://chezgastronomique.com/culinary-calendar/july/#07-13-national-be
+ ef-tallow-day
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

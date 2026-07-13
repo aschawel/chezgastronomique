@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chez Gastronomique//The Culinary Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07-14-national-macaroni-and-cheese-day-2026@chezgastronomique.com
+DTSTAMP:20260712T230000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:National Macaroni and Cheese Day
+DESCRIPTION:Explore this observance in The Culinary Calendar by Chez Gastro
+ nomique: https://chezgastronomique.com/culinary-calendar/july/#07-14-natio
+ nal-macaroni-and-cheese-day
+URL:https://chezgastronomique.com/culinary-calendar/july/#07-14-national-ma
+ caroni-and-cheese-day
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

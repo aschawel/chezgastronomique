@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chez Gastronomique//The Culinary Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07-26-doy-no-ushi-no-hi-day-of-the-ox-2026@chezgastronomique.com
+DTSTAMP:20260712T230000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:Doyō no Ushi no Hi / Day of the Ox
+DESCRIPTION:Explore this observance in The Culinary Calendar by Chez Gastro
+ nomique: https://chezgastronomique.com/culinary-calendar/july/#07-26-doy-n
+ o-ushi-no-hi-day-of-the-ox
+URL:https://chezgastronomique.com/culinary-calendar/july/#07-26-doy-no-ushi
+ -no-hi-day-of-the-ox
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

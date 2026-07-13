@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chez Gastronomique//The Culinary Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07-10-pick-blueberries-day-2026@chezgastronomique.com
+DTSTAMP:20260712T230000Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:Pick Blueberries Day
+DESCRIPTION:Explore this observance in The Culinary Calendar by Chez Gastro
+ nomique: https://chezgastronomique.com/culinary-calendar/july/#07-10-pick-
+ blueberries-day
+URL:https://chezgastronomique.com/culinary-calendar/july/#07-10-pick-bluebe
+ rries-day
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
